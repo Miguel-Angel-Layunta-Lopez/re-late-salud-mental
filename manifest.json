@@ -1,0 +1,80 @@
+{
+  "id": "./",
+  "name": "Re-Late · Cuidado de la Salud Mental",
+  "short_name": "Re-Late",
+  "description": "Seguimiento local de salud mental: diario emocional, calendario de depresión, constantes vitales, tabaquismo, alcohol (AUDIT-C) y otras adicciones, medicación y adherencia, ideación autolítica, PHQ-9 y GAD-7, gráficas e informe para la consulta. Sin cuentas, sin servidores, sin telemetría.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#f6f4ef",
+  "theme_color": "#2f7d63",
+  "categories": ["health", "medical", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+	  {
+  "src": "icons/icon-192.png",
+  "sizes": "192x192",
+  "type": "image/png",
+  "purpose": "any"
+},
+{
+  "src": "icons/icon-512.png",
+  "sizes": "512x512",
+  "type": "image/png",
+  "purpose": "any maskable"
+},
+
+      "purpose": "any"
+    },
+    {
+      "src": "icons/apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Diario emocional",
+      "short_name": "Diario",
+      "description": "Registrar ánimo, ansiedad, sueño y energía de hoy",
+      "url": "./#diario",
+      "icons": [{ "src": "icons/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }]
+    },
+    {
+      "name": "Calma · SOS",
+      "short_name": "Calma",
+      "description": "Respiración guiada, grounding y ayuda inmediata",
+      "url": "./#crisis",
+      "icons": [{ "src": "icons/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }]
+    },
+    {
+      "name": "Medicación de hoy",
+      "short_name": "Medicación",
+      "description": "Marcar las tomas del día y ver la adherencia",
+      "url": "./#medicacion",
+      "icons": [{ "src": "icons/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }]
+    },
+    {
+      "name": "Informe para la consulta",
+      "short_name": "Informe",
+      "description": "Componer el informe del periodo y guardarlo en PDF",
+      "url": "./#informe",
+      "icons": [{ "src": "icons/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }]
+    }
+  ]
+}
